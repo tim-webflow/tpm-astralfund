@@ -1,6 +1,8 @@
 "use client";
 
 import { Section, Block, Link } from "@/devlink/_Builtin";
+import { Navbar } from "@/devlink/Navbar"; // Import the Navbar component
+import { Footer } from "@/devlink/Footer"; // Import the Footer component
 
 export default function Home() {
   return (
@@ -14,6 +16,13 @@ export default function Home() {
       }}
     >
       <Block tag="div" className="container">
+        {/* Add Nav Bar with props*/}
+        <Navbar
+          navbarLinkFeatures="Hello"
+          navbarLinkProducts="Webflow"
+          navbarLinkResources="Cloud"
+          navbarLinkContact="Contact Tim"
+        />
         <Block
           tag="div"
           className="hero-split"
@@ -58,6 +67,7 @@ export default function Home() {
             </Link>
           </div>
         </Block>
+        <Footer /> {/* Add Footer */}
       </Block>
     </Section>
   );
